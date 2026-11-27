@@ -70,6 +70,6 @@ Three levels:
 
 ## About
 
-Made by [Franco Minutti](https://www.linkedin.com/in/franco-minutti-37aab820b), Bubble.io developer who builds with Claude Code every day.
+Made by [Franco Minutti](https://www.linkedin.com/in/franco-minutti-37aab820b), Bubble.io developer working AI-first with Claude Code.
 
 License: [MIT](LICENSE).
