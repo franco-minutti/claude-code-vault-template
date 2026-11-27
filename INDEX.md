@@ -18,7 +18,8 @@ vault/
 ├─ Templates/           note templates
 ├─ Inbox/               loose notes
 ├─ Knowledge/           shared knowledge
-└─ Example Project/     a project
+├─ Example Project/     a project
+└─ .claude/skills/      skills that point to instructions (hidden in Obsidian)
 ```
 
 ## Root

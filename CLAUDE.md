@@ -22,7 +22,7 @@ Spaces:
 | --- | --- |
 | Create folders or notes | [[Vault structure]] |
 | Write or edit any note | [[Note format]] |
-| File loose notes from `Inbox/` | [[Process the inbox]] |
+| File loose notes from `Inbox/` | [[Process the inbox]] (also `/process-inbox`) |
 | Add, move or close tasks | [[Task management]] |
 
 ## Rules that always apply

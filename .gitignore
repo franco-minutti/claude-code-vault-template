@@ -1,4 +1,11 @@
+# Obsidian: per-device layout and cache
 .obsidian/workspace*.json
 .obsidian/cache
 .trash/
+
+# Claude Code: personal, not shared
+CLAUDE.local.md
+
+# OS
 .DS_Store
+Thumbs.db
